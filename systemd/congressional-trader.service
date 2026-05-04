@@ -1,0 +1,18 @@
+[Unit]
+Description=Congressional Trader — follows congressional disclosures and places debit spreads
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=darshan
+WorkingDirectory=/home/darshan/congressional_trader
+ExecStart=/home/darshan/congressional_trader/venv/bin/python main.py
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=congressional-trader
+
+[Install]
+WantedBy=multi-user.target
