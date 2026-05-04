@@ -78,6 +78,7 @@ class Config:
     # Secrets from env (separate keys from day_trader)
     alpaca_api_key: str = field(default_factory=lambda: os.getenv("CT_ALPACA_API_KEY", ""))
     alpaca_secret_key: str = field(default_factory=lambda: os.getenv("CT_ALPACA_SECRET_KEY", ""))
+    fmp_api_key: str = field(default_factory=lambda: os.getenv("CT_FMP_API_KEY", ""))
     resend_api_key: str = field(default_factory=lambda: os.getenv("RESEND_API_KEY", ""))
     notify_email_from: str = field(default_factory=lambda: os.getenv("NOTIFY_EMAIL_FROM", ""))
     notify_email_to: str = field(default_factory=lambda: os.getenv("NOTIFY_EMAIL_TO", ""))
